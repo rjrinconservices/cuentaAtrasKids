@@ -9,14 +9,15 @@ Funciona en el navegador del móvil, la tablet o el ordenador, tanto **en vertic
 ## ✨ Qué hace
 
 **Para los peques**
-- 🟢 **Disco que se vacía**: un quesito grande que cambia de verde a amarillo y luego a rojo cuando queda poco.
+- 🟢 **Disco que se vacía**: un quesito grande que, en modo semáforo, cambia de verde a amarillo y luego a rojo cuando queda poco.
 - ⚪ **Bolitas**: cada una equivale a un trozo de tiempo (1 minuto, 10 segundos o 5 minutos según la duración) y se encogen hasta desaparecer.
-- 🐻 **Un amigo que camina** hasta la bandera 🏁. Cuando queda poco tiempo, el amigo del centro se pone nervioso y tiembla.
+- 🦊 **Un amigo que camina** hasta la bandera 🏁: zorro, conejo, unicornio, gato, perro, cerdo, dinosaurio o **cualquier emoji** que elijas con ➕. Cuando queda poco tiempo, el amigo del centro se pone nervioso y tiembla.
 - 🔟 **Últimos 10 segundos** con números grandes y tic-tac opcional.
 - 🎉 **Fiesta al terminar**: melodía, vibración y lluvia de confeti.
 
 **Para los mayores**
-- Botones rápidos de 1, 2, 3, 5, 10, 15, 20, 30, 45 y 60 minutos. Cada uno muestra en pequeño qué parte de una hora es.
+- Botones rápidos de 5, 10, 15, 20 y 30 minutos. Cada uno muestra en pequeño qué parte de una hora es.
+- **Colores configurables**: color de fondo (oscuros o claro) y color del tiempo (quesito, bolitas y barra), en modo semáforo o con un color fijo. Con 🎨 puedes elegir cualquier color.
 - Ajuste manual de minutos y segundos (en saltos de 15 s). Mantén pulsado + o − para ir más rápido.
 - Durante la cuenta: **pausa**, **+1 minuto** y **salir** (hay que pulsar dos veces, así no se cancela sin querer).
 - Opciones de sonido, tic-tac final y reloj en números.
@@ -49,8 +50,10 @@ Todo está en `index.html`:
 | Qué cambiar | Dónde |
 |---|---|
 | Amigos disponibles | constante `CHARS` |
+| Emojis sugeridos en el selector ➕ | constante `SUGGEST` |
 | Tiempos rápidos | constante `PRESETS` |
-| Colores de fondo y paneles | variables CSS en `:root` |
+| Colores de fondo disponibles | constante `BGS` |
+| Colores del tiempo disponibles | constante `PROGS` |
 | Melodía final | función `fanfare()` |
 
 ## 📁 Archivos
