@@ -1,0 +1,61 @@
+# ⏳ Cuenta atrás para peques
+
+Un temporizador muy visual pensado para niños y niñas que todavía no entienden bien el paso del tiempo. En lugar de números, ven cómo el tiempo **se va gastando**: un disco de color que se vacía, unas bolitas que desaparecen y un amigo que camina hasta la meta.
+
+Funciona en el navegador del móvil, la tablet o el ordenador, tanto **en vertical como en apaisado**. Es un único archivo HTML, sin dependencias ni conexión a internet.
+
+## ✨ Qué hace
+
+**Para los peques**
+- 🟢 **Disco que se vacía**: un quesito grande que cambia de verde a amarillo y luego a rojo cuando queda poco.
+- ⚪ **Bolitas**: cada una equivale a un trozo de tiempo (1 minuto, 10 segundos o 5 minutos según la duración) y se encogen hasta desaparecer.
+- 🐻 **Un amigo que camina** hasta la bandera 🏁. Cuando queda poco tiempo, el amigo del centro se pone nervioso y tiembla.
+- 🔟 **Últimos 10 segundos** con números grandes y tic-tac opcional.
+- 🎉 **Fiesta al terminar**: melodía, vibración y lluvia de confeti.
+
+**Para los mayores**
+- Botones rápidos de 1, 2, 3, 5, 10, 15, 20, 30, 45 y 60 minutos. Cada uno muestra en pequeño qué parte de una hora es.
+- Ajuste manual de minutos y segundos (en saltos de 15 s). Mantén pulsado + o − para ir más rápido.
+- Durante la cuenta: **pausa**, **+1 minuto** y **salir** (hay que pulsar dos veces, así no se cancela sin querer).
+- Opciones de sonido, tic-tac final y reloj en números.
+- Mantiene la pantalla encendida mientras corre el tiempo (si el navegador lo permite).
+- Recuerda el último tiempo, el amigo y las opciones elegidas.
+
+## 🚀 Cómo usarla
+
+### En el ordenador
+Abre `index.html` con doble clic. Y listo.
+
+### En el móvil
+Hay que publicarla en alguna web. Algunas opciones gratuitas:
+
+- **Netlify Drop**: entra en <https://app.netlify.com/drop> y arrastra la carpeta del proyecto.
+- **GitHub Pages**: sube el proyecto a un repositorio y activa *Settings → Pages* sobre la rama `main`.
+- **Cloudflare Pages**, **Vercel** o cualquier hosting estático.
+
+Después, ábrela en el móvil y añádela a la pantalla de inicio para que se abra a pantalla completa, como una app:
+- **iPhone (Safari)**: botón Compartir → *Añadir a pantalla de inicio*.
+- **Android (Chrome)**: menú ⋮ → *Añadir a pantalla de inicio* / *Instalar app*.
+
+## 🛠️ Personalizar
+
+Todo está en `index.html`:
+
+| Qué cambiar | Dónde |
+|---|---|
+| Amigos disponibles | constante `CHARS` |
+| Tiempos rápidos | constante `PRESETS` |
+| Colores de fondo y paneles | variables CSS en `:root` |
+| Melodía final | función `fanfare()` |
+
+## 📁 Archivos
+
+```
+index.html   La app completa (HTML + CSS + JavaScript)
+README.md    Este documento
+LICENSE      Licencia MIT
+```
+
+## 📄 Licencia
+
+Proyecto libre y gratuito bajo licencia [MIT](LICENSE): puedes usarlo, copiarlo, modificarlo y compartirlo como quieras.
