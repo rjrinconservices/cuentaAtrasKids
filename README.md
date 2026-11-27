@@ -1,5 +1,7 @@
 # ⏳ Cuenta atrás para peques
 
+### 👉 [Abrir la app: rjrinconservices.github.io/cuentaAtrasKids](https://rjrinconservices.github.io/cuentaAtrasKids/)
+
 Un temporizador muy visual pensado para niños y niñas que todavía no entienden bien el paso del tiempo. En lugar de números, ven cómo el tiempo **se va gastando**: un disco de color que se vacía, unas bolitas que desaparecen y un amigo que camina hasta la meta.
 
 Funciona en el navegador del móvil, la tablet o el ordenador, tanto **en vertical como en apaisado**. Es un único archivo HTML, sin dependencias ni conexión a internet.
@@ -23,11 +25,14 @@ Funciona en el navegador del móvil, la tablet o el ordenador, tanto **en vertic
 
 ## 🚀 Cómo usarla
 
+### Online
+La app está publicada en GitHub Pages: **<https://rjrinconservices.github.io/cuentaAtrasKids/>**
+
 ### En el ordenador
 Abre `index.html` con doble clic. Y listo.
 
-### En el móvil
-Hay que publicarla en alguna web. Algunas opciones gratuitas:
+### En tu propia web
+Si quieres publicar tu propia copia, estas son algunas opciones gratuitas:
 
 - **Netlify Drop**: entra en <https://app.netlify.com/drop> y arrastra la carpeta del proyecto.
 - **GitHub Pages**: sube el proyecto a un repositorio y activa *Settings → Pages* sobre la rama `main`.
